@@ -1,5 +1,5 @@
 // 单文件本身就是可运行的完整版本。新缓存验证通过才替换旧缓存。
-const release = "2d8e11c9de71",
+const release = "95a02e812158",
   root = new URL("./", self.location.href)
 const cacheName = "afterlight-game-" + release
 const complete = (page) =>
